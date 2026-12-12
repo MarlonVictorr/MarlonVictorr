@@ -16,7 +16,7 @@
 
 ## Sobre mim
 
-Desenvolvo, mantenho e evoluo **sistemas web corporativos de ponta a ponta**, do banco de dados à interface. De 2023 a 2026 fui Analista de Desenvolvimento de Sistemas Pleno na **Real H Nutrição e Saúde Animal**, onde cuidei de sistemas internos usados no dia a dia de várias áreas da empresa.
+Desenvolvo, mantenho e evoluo **sistemas web corporativos de ponta a ponta**, do banco de dados à interface. Na **Real H Nutrição e Saúde Animal**, como Analista de Desenvolvimento de Sistemas Pleno, criei e mantive os sistemas internos usados no dia a dia de várias áreas da empresa, de chamados e RH a produção e custos.
 
 **Busco vagas de** Desenvolvedor Full Stack / Back-End, Analista de Sistemas e Analista de Desenvolvimento.
 
